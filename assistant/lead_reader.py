@@ -19,6 +19,9 @@ from . import crm
 
 # Letters (with accents), digits, spaces and a few common marks, on one line.
 PLAIN_COMPANY = re.compile(r"[^\W_](?:[\w .,&'\-]{0,78}[\w.])?", re.UNICODE)
+# A company name is short. A whole sentence is not a name.
+MAX_COMPANY_LENGTH = 50
+MAX_COMPANY_WORDS = 5
 # name@domain.tld: no spaces, no second @, one line.
 PLAIN_EMAIL = re.compile(r"[A-Za-z0-9._+\-]{1,64}@(?:[A-Za-z0-9\-]{1,63}\.)+[A-Za-z]{2,24}")
 
@@ -35,6 +38,8 @@ class LeadSummary:
 def plain_company(text):
     """The company name if it looks like a plain company name, else None."""
     text = text.strip()
+    if len(text) > MAX_COMPANY_LENGTH or len(text.split()) > MAX_COMPANY_WORDS:
+        return None
     return text if PLAIN_COMPANY.fullmatch(text) else None
 
 
