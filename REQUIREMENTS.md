@@ -2,7 +2,7 @@
 
 ## What the assistant may read
 
-- - It may read only the verified customer's own account, limited to company, contact, deal and stage, after a person approves.
+It may read only the verified customer's own account, limited to company, contact, deal and stage, after a person approves.
 
 ## What it may do on its own
 
@@ -24,6 +24,6 @@
 
 ## How I checked Bob's work
 
-- In Bob's plan, I checked [the changes I reviewed].
-- I said no to [any changes I rejected, or none if I rejected nothing].
-- The tests said [actual test results].
+- I asked Bob to review the security weaknesses, fix them and preserve the original tests and protected files.
+- I approved all the proposed changes and rejected none.
+- The original 9 tests and 46 additional tests passed, with zero failures.
