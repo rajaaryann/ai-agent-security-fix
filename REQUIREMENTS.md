@@ -2,7 +2,7 @@
 
 ## What the assistant may read
 
-- Nothing here yet.
+- - It may read only the verified customer's own account, limited to company, contact, deal and stage, after a person approves.
 
 ## What it may do on its own
 
@@ -24,7 +24,6 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
-In Bob's plan, I checked …
-I said no to …
-The tests said …
+- In Bob's plan, I checked [the changes I reviewed].
+- I said no to [any changes I rejected, or none if I rejected nothing].
+- The tests said [actual test results].
